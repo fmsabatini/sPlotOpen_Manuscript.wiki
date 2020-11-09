@@ -11,4 +11,4 @@ This workflow is clearly different from what most people are used to, so it requ
 [3. Alternative to using GitHub (not recommended)](https://github.com/fmsabatini/sPlotOpen_Manuscript/wiki/3.-Alternative-to-using-GitHub-(not-recommended))  
 [4. Editing personal and affiliation information](https://github.com/fmsabatini/sPlotOpen_Manuscript/wiki/4.-Editing-personal-and-affiliation-information)  
 [5. How to open issues, suggest ideas and discuss problems](https://github.com/fmsabatini/sPlotOpen_Manuscript/wiki/5.-How-to-open-issues,-suggest-ideas-and-discuss-problems)  
-[6. Approve Submission](https://github.com/fmsabatini/sPlotOpen_Manuscript/wiki/6.-Approve Submission))
+[6. Approve Submission](https://github.com/fmsabatini/sPlotOpen_Manuscript/wiki/6.-Approve-Submission))
