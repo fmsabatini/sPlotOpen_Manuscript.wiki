@@ -6,8 +6,8 @@ In a nutshell, the manuscript is created and maintained similarly to programming
 This workflow is clearly different from what most people are used to, so it requires a bit of adaptability, and a **GitHub account**. 
 
 ## Table of contents
-1. Accessing the manuscript
-2. How to contribute edits using GitHub’s browser interface
-3. Alternative to using GitHub (not recommended)
-4. Editing personal and affiliation information
-5. How to open issues, suggest ideas and discuss problems
+[1. Accessing the manuscript](https://github.com/fmsabatini/sPlotOpen_Manuscript/wiki/1)  
+2. How to contribute edits using GitHub’s browser interface  
+3. Alternative to using GitHub (not recommended)  
+4. Editing personal and affiliation information  
+5. How to open issues, suggest ideas and discuss problems  
